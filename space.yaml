@@ -1,0 +1,6 @@
+spec:
+  python: "3.12"
+  requirements: requirements.txt
+  app: app.py
+  env:
+    - GEMINI_API_KEY
