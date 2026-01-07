@@ -10,17 +10,17 @@ from agents import RunConfig
 
 load_dotenv()
 
-gemini_api_key = os.getenv("GEMINI_API_KEY")
-if not gemini_api_key:
-    raise RuntimeError("⚠ GEMINI_API_KEY not set in .env file")
+openrouter_api_key = os.getenv("OPENROUTER_API_KEY")
+if not openrouter_api_key:
+    raise RuntimeError("⚠ OPENROUTER_API_KEY not set in .env file")
 
 external_client = AsyncOpenAI(
-    api_key=gemini_api_key,
-    base_url="https://generativelanguage.googleapis.com/v1beta/openai/",
+    api_key=openrouter_api_key,
+    base_url="https://openrouter.ai/api/v1",
 )
 
 model = OpenAIChatCompletionsModel(
-    model="gemini-2.0-flash",
+    model="google/gemini-flash-2.0",
     openai_client=external_client
 )
 

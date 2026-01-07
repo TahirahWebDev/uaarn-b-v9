@@ -31,7 +31,7 @@ This is a FastAPI backend application that provides AI-powered career mentoring 
 
 You'll need to set the following environment variable:
 
-- `GEMINI_API_KEY` - Your Google Gemini API key
+- `OPENROUTER_API_KEY` - Your OpenRouter API key
 
 ## Usage
 

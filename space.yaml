@@ -3,4 +3,4 @@ spec:
   requirements: requirements.txt
   app: app.py
   env:
-    - GEMINI_API_KEY
+    - OPENROUTER_API_KEY
